@@ -8,4 +8,5 @@ Welcome to the lose-your-head-the-client-case wiki! ⬇️
 
 [4. Bouwen](https://github.com/ArexanK/INK-the-client-case-S14/wiki/4.-Integreren)
 
+[5. Testen](https://github.com/ArexanK/INK-the-client-case-S14/wiki/5.-Testen)
 
