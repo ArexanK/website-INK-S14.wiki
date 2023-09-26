@@ -1,3 +1,5 @@
-Welcome to the lose-your-head-the-client-case wiki! 
+Welcome to the lose-your-head-the-client-case wiki! ⬇️
+
+[1. Analyseren](https://github.com/ArexanK/INK-the-client-case-S14/wiki/1.-Analyseren)
 
 
