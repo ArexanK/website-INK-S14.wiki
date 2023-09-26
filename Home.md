@@ -10,3 +10,4 @@ Welcome to the lose-your-head-the-client-case wiki! ⬇️
 
 [5. Testen](https://github.com/ArexanK/INK-the-client-case-S14/wiki/5.-Testen)
 
+[6. Debriefing](https://github.com/ArexanK/INK-the-client-case-S14/wiki/6.-Debriefing)
